@@ -2,5 +2,5 @@
 - 12/8/26
 - Staff Directory
 - We were supposed to make another website using Next Js but instead having to fetch information from another api
-- Reviewer: 
-- Review: 
+- Reviewer: Chris Estrada   
+- Review: The list displays and the page loads fine but you didn't remove the classes from the layout.tsx so a warning popped up.
