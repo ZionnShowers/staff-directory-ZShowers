@@ -4,3 +4,5 @@
 - We were supposed to make another website using Next Js but instead having to fetch information from another api
 - Reviewer: Chris Estrada   
 - Review: The list displays and the page loads fine but you didn't remove the classes from the layout.tsx so a warning popped up.
+- Reviewer: Brandon Langehennig
+- Review: everything works as far as i can tell, including the updated component.
